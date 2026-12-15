@@ -72,7 +72,7 @@ Supervisor: **Qijia Shao**, Tenure-Track Assistant Professor
 
 # Publications
 
-1. Y. Zhang, C. Xu, **H. Zhou**, et al. “**In-RECAP: Supporting CIB-Grounded Assessment of Parent Sensitivity and Child Withdrawal in Parent-Mediated Autism Interventions.**” *Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies*, 10(4), 2026. https://doi.org/10.1145/3857979.
+1. Y. Zhang, C. Xu, **H. Zhou**, et al. “**In-RECAP: Supporting CIB-Grounded Assessment of Parent Sensitivity and Child Withdrawal in Parent-Mediated Autism Interventions.**” *Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies*, 10(4), 2026. [10.1145/3857979](https://doi.org/10.1145/3857979).
 
 {% comment %}
 2. **H. Zhou**, Y. He, et al. “**BrainSAG: Subnetwork-Adaptive Graph Transformer for EEG-fMRI Cross-Modal Brain Disorder Diagnosis.**” Under review at *ICASSP 2027*.
